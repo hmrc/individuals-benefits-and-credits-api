@@ -1,11 +1,10 @@
-import play.sbt.PlayImport.ws
 import sbt.*
 
 object AppDependencies {
   val hmrc = "uk.gov.hmrc"
   val hmrcMongo = s"$hmrc.mongo"
   val playVersion = "play-30"
-  val hmrcBootstrapVersion = "10.8.0"
+  val hmrcBootstrapVersion = "10.10.0"
   val hmrcMongoVersion = "2.14.0"
 
   val compile: Seq[ModuleID] = Seq(
